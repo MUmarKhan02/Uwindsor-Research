@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Datasets (downloaded by the scripts)
+data/
+
+# Office lock and temp files
+~$*
+*.tmp
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Third-party material: link, don't commit
+super-pixels/
+papers/
